@@ -1,0 +1,6 @@
+{
+  "name": "SurveyInsight Pro: Colombia 2026",
+  "description": "Professional analytics dashboard for sociopolitical surveys using R-based statistical methodologies and CRISP-DM framework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Data Visualization", "PDF Analysis", "R-Style Logic Reports"]
+}

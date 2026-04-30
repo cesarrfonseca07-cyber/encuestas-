@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #F2F0EB;
+  --color-brand-ink: #101010;
+  --color-brand-secondary: #E5E4E0;
+  
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "Courier New", Courier, monospace;
+  --font-serif: "Georgia", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-ink font-sans antialiased;
+  }
+}
+
+@layer components {
+  .high-density-border {
+    @apply border border-brand-ink;
+  }
+  
+  .data-label {
+    @apply font-serif italic text-[11px] uppercase tracking-wider text-brand-ink font-bold;
+  }
+  
+  .data-value {
+    @apply font-mono text-[12px] tracking-tighter text-brand-ink font-black transition-colors;
+  }
+
+  .prose-industrial {
+    @apply text-brand-ink;
+    h1, h2, h3, h4 { @apply text-brand-ink font-black tracking-tight uppercase; }
+    p, li { @apply text-brand-ink leading-relaxed font-medium; }
+    code { @apply bg-brand-secondary px-1 py-0.5 rounded text-[11px] font-mono; }
+    pre { @apply bg-brand-ink text-brand-bg p-4 overflow-x-auto !border-none; }
+    pre code { @apply bg-transparent p-0 text-brand-bg; }
+  }
+}
